@@ -43,3 +43,5 @@
   .design>.section-title,
   .lineup>.section-title{padding-top:8px}
 }
+
+.features h2 .keep-line{display:inline-block;white-space:nowrap}
