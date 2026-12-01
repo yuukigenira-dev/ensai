@@ -35,13 +35,13 @@
 .craft>.section-title,
 .design>.section-title,
 .lineup>.section-title{
-  padding-top:8px;
+  padding-top:32px;
 }
 @media (max-width:600px){
   .chapter-no{font-size:40px}
   .craft>.section-title,
   .design>.section-title,
-  .lineup>.section-title{padding-top:8px}
+  .lineup>.section-title{padding-top:24px}
 }
 
 .features h2 .keep-line{display:inline-block;white-space:nowrap}
