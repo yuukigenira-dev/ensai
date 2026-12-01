@@ -10,3 +10,36 @@
 .hero-cta .line>.arrow{position:absolute;right:.55em;font-size:1.3em}
 .hero .cta.line strong{font-size:1.45em;white-space:nowrap}
 .hero .cta.line small{font-size:.64em;white-space:nowrap}
+
+
+/* Chapter numbers 01–03 (CRAFT / DESIGN / FIND only). Comp: FOT-UD角ゴ_ラージ 50px, #bfd8e0. */
+@font-face{
+  font-family:"BIZ UDPGothic";
+  src:url("fonts/biz-udpgothic-digits.woff2") format("woff2");
+  font-weight:400;
+  font-style:normal;
+  font-display:swap;
+  unicode-range:U+0030-0039;
+}
+.chapter-no{
+  font-family:"BIZ UDPGothic",sans-serif;
+  font-weight:400;
+  font-size:50px;
+  line-height:1;
+  color:#bfd8e0;
+  letter-spacing:0;
+  margin:0 0 0.18em;
+  padding:0;
+  text-align:center;
+}
+.craft>.section-title,
+.design>.section-title,
+.lineup>.section-title{
+  padding-top:8px;
+}
+@media (max-width:600px){
+  .chapter-no{font-size:40px}
+  .craft>.section-title,
+  .design>.section-title,
+  .lineup>.section-title{padding-top:8px}
+}
