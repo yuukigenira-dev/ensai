@@ -102,7 +102,7 @@ dialog button { min-height: 44px; font-size: 16px; }
   .lineup .section-title { padding-top: 44px; }
   .craft > .section-title,
   .design > .section-title,
-  .lineup > .section-title { padding-top: 24px; }
+  .lineup > .section-title { padding-top: 40px; }
   .chapter-no { font-size: 40px; }
   .lineup h2 { font-size: 22px; }
   .product-grid { gap: 28px 16px; padding-bottom: 32px; }
